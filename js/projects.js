@@ -14,6 +14,48 @@ const projects = [
     // ========================================
     // FEATURED
     // ========================================
+
+    {
+        id: 'gridmind-ai',
+        title: 'GridMind AI — Master’s Thesis',
+        category: 'data',
+        type: 'featured',
+
+        image: 'assets/projects/gridmind_ai.png',
+
+        shortDescription:
+            'Intelligent energy analytics platform for the Spanish electricity market, combining data engineering, machine learning and generative AI.',
+
+        description: `
+            Master’s Thesis focused on the development of an intelligent
+            web platform for analysing the Spanish electricity market.
+
+            The platform integrates real e·sios data from Red Eléctrica,
+            processing 12 key indicators related to electricity prices,
+            demand and generation through a data pipeline and PostgreSQL.
+
+            It provides historical analytics, territorial comparisons,
+            24-hour and 7-day electricity price forecasting, and an
+            AI assistant for natural language data exploration.
+
+            The project also includes an experimental evaluation of
+            potential electricity cost savings based on price predictions.
+        `,
+
+        technologies: [
+            'python',
+            'postgresql',
+            'pandas',
+            'scikitlearn'
+        ],
+
+        links: [
+            {
+                "text": "GitHub",
+                "url": "https://github.com/ANortess/gridmind-ai"
+            }
+        ]
+    },
     {
         "id": "employer-brand-nlp",
         "title": "Employer Brand Analysis with NLP",
@@ -890,6 +932,15 @@ function createTechnologyElements(technologies) {
         statsmodels: {
             name: 'Statsmodels',
             image: 'assets/skills/statsmodels_logo.png'
+        },
+        postgresql: {
+            name: 'PostgreSQL',
+            image: 'assets/skills/logo_postgresql.png'
+        },
+
+        langgraph: {
+            name: 'LangGraph',
+            image: 'assets/skills/logo_langgraph.png'
         }
     };
     return technologies

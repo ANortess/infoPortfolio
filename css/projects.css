@@ -862,12 +862,10 @@
 .language-box {
     display: flex;
     align-items: center;
-
     gap: 7px;
-
     padding: 6px 9px;
-
     border-radius: 5px;
+    background-color: #414141;
 }
 
 .language-image {
@@ -988,18 +986,6 @@
 .language-box.lightgbm {
     background-color: #C4D5AB;
 }
-
-.language-box:is(
-    .transformers,
-    .pytorch,
-    .bertopic,
-    .scikitlearn,
-    .xgboost,
-    .lightgbm
-) .language-text {
-    color: #202630;
-}
-
 
 /* =========================================================
    LINKS
@@ -1290,4 +1276,99 @@
         width: 20px;
         height: 20px;
     }
+}
+
+
+/* NEW TECHNOLOGY COLORS */
+
+.language-box.postgresql {
+    background-color: #336791;
+}
+
+.language-box.langgraph {
+    background-color: #347C70;
+}
+
+.language-box.distilbert {
+    background-color: #536B98;
+}
+
+/* MACHINE LEARNING & AI COLORS */
+
+.language-box.transformers {
+    background-color: #998039;
+}
+
+.language-box.pytorch {
+    background-color: #B75C46;
+}
+
+.language-box.bertopic {
+    background-color: #79649B;
+}
+
+.language-box.scikitlearn {
+    background-color: #527E96;
+}
+
+.language-box.xgboost {
+    background-color: #4C8574;
+}
+
+.language-box.lightgbm {
+    background-color: #688446;
+}
+
+/* ALL TECHNOLOGY TEXT */
+
+#projects .language-box .language-text {
+    color: #ffffff;
+}
+
+/* DEFAULT BACKGROUND FOR NEW TECHNOLOGIES */
+
+.language-box:not([class=""]) {
+    /* Fallback definido en la regla base de abajo */
+}
+
+/* FIX PROJECT TECHNOLOGIES */
+
+#projects .language-box .language-text {
+    color: #ffffff !important;
+}
+
+#projects .language-box.postgresql {
+    background-color: #336791 !important;
+}
+
+#projects .language-box.langgraph {
+    background-color: #347C70 !important;
+}
+
+#projects .language-box.scikitlearn {
+    background-color: #527E96 !important;
+}
+
+#projects .language-box.pytorch {
+    background-color: #B75C46 !important;
+}
+
+#projects .language-box.transformers {
+    background-color: #998039 !important;
+}
+
+#projects .language-box.bertopic {
+    background-color: #79649B !important;
+}
+
+#projects .language-box.xgboost {
+    background-color: #4C8574 !important;
+}
+
+#projects .language-box.lightgbm {
+    background-color: #688446 !important;
+}
+
+#projects .language-box.distilbert {
+    background-color: #536B98 !important;
 }

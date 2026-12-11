@@ -450,3 +450,255 @@
         padding: 20px 0;
     }
 }
+
+/* =====================================================
+   NEW DATA ENGINEERING SKILLS
+===================================================== */
+
+.skill_main.postgresql {
+    color: #6999C5;
+}
+
+.skill_tag.etl {
+    color: #65B5A4;
+}
+
+.skill_tag.pipelines {
+    color: #7BA6CF;
+}
+
+.skill_tag.warehouse {
+    color: #B49BD5;
+}
+
+.skill_tag.modelling {
+    color: #D0A878;
+}
+
+
+/* =====================================================
+   NEW MACHINE LEARNING & AI SKILLS
+===================================================== */
+
+.skill_main.langgraph {
+    background-color: #A9CFC3;
+}
+
+.skill_tag.transformers {
+    background-color: #D8BC69;
+}
+
+.skill_tag.llms {
+    background-color: #B9C9E2;
+}
+
+.skill_tag.agents {
+    background-color: #A9CFC3;
+}
+
+.skill_tag.forecasting {
+    background-color: #D9C6A5;
+}
+
+.skill_tag.evaluation {
+    background-color: #C4B6D9;
+}
+
+.skill_tag.features {
+    background-color: #C4D5AB;
+}
+
+.skills_section.ai .skill_main span {
+    color: #202630;
+}
+
+.skills_section.ai .skill_main:hover {
+    filter: brightness(1.05);
+    background-color: revert-layer;
+}
+
+.skills_section.ai .skill_main.scikitlearn:hover {
+    background-color: #B5CDD9;
+}
+
+.skills_section.ai .skill_main.pytorch:hover {
+    background-color: #E8C2B8;
+}
+
+.skills_section.ai .skill_main.langgraph:hover {
+    background-color: #A9CFC3;
+}
+
+
+/* =====================================================
+   NEW SOFTWARE DEVELOPMENT SKILLS
+===================================================== */
+
+.skill_main.react {
+    color: #61DAFB;
+}
+
+.skill_main.node {
+    color: #83B76C;
+}
+
+.skill_tag.cpp {
+    color: #659AD2;
+}
+
+.skill_tag.rest {
+    color: #65B5A4;
+}
+
+.skill_tag.git {
+    color: #F05032;
+}
+
+.skill_tag.github {
+    color: #B9B9B9;
+}
+
+.skill_tag.testing {
+    color: #B49BD5;
+}
+
+.skill_tag.uiux {
+    color: #D0A878;
+}
+
+/* =====================================================
+   MACHINE LEARNING & AI
+===================================================== */
+
+.skill_main.scikitlearn {
+    color: #F89939;
+}
+
+.skill_main.pytorch {
+    color: #EE4C2C;
+}
+
+.skill_main.langgraph {
+    color: #65B5A4;
+}
+
+.skill_tag.transformers {
+    color: #D8BC69;
+}
+
+.skill_tag.lightgbm {
+    color: #A8C77B;
+}
+
+.skill_tag.xgboost {
+    color: #79B5A3;
+}
+
+.skill_tag.bertopic {
+    color: #B5A3CD;
+}
+
+.skill_tag.distilbert {
+    color: #A9B9D6;
+}
+
+.skill_tag.llms {
+    color: #B9C9E2;
+}
+
+.skill_tag.agents {
+    color: #A9CFC3;
+}
+
+.skill_tag.forecasting {
+    color: #D9C6A5;
+}
+
+.skill_tag.evaluation {
+    color: #C4B6D9;
+}
+
+.skill_tag.features {
+    color: #C4D5AB;
+}
+
+/* =====================================================
+   FIX MACHINE LEARNING & AI
+===================================================== */
+
+#skills .skills_section.ai .skill_main {
+    background-color: rgba(226, 211, 210, 0.07);
+}
+
+#skills .skills_section.ai .skill_main:hover {
+    background-color: rgba(226, 211, 210, 0.12);
+    filter: none;
+}
+
+#skills .skills_section.ai .skill_main span {
+    color: rgb(226, 211, 210);
+}
+
+#skills .skills_section.ai .skill_tag {
+    background-color: rgba(226, 211, 210, 0.035);
+}
+
+#skills .skills_section.ai .skill_tag:hover {
+    background-color: rgba(226, 211, 210, 0.08);
+}
+
+/* Main skills */
+
+#skills .skill_main.scikitlearn {
+    color: #F89939;
+}
+
+#skills .skill_main.pytorch {
+    color: #EE4C2C;
+}
+
+#skills .skill_main.langgraph {
+    color: #65B5A4;
+}
+
+/* Secondary skills */
+
+#skills .skill_tag.transformers {
+    color: #D8BC69;
+}
+
+#skills .skill_tag.lightgbm {
+    color: #A8C77B;
+}
+
+#skills .skill_tag.xgboost {
+    color: #79B5A3;
+}
+
+#skills .skill_tag.bertopic {
+    color: #B5A3CD;
+}
+
+#skills .skill_tag.distilbert {
+    color: #A9B9D6;
+}
+
+#skills .skill_tag.llms {
+    color: #B9C9E2;
+}
+
+#skills .skill_tag.agents {
+    color: #A9CFC3;
+}
+
+#skills .skill_tag.forecasting {
+    color: #D9C6A5;
+}
+
+#skills .skill_tag.evaluation {
+    color: #C4B6D9;
+}
+
+#skills .skill_tag.features {
+    color: #C4D5AB;
+}
